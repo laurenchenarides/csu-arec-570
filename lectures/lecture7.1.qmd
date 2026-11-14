@@ -1,9 +1,11 @@
 ---
-title: "Lecture 7.1: Reviewing Research"
+title: "Lecture 7.1: Referee Reports and Editorial Review"
 subtitle: "AREC 570 / ECON 530 · Unit 7"
 author: "Lauren Chenarides"
 lecture: "7.1"
 order: 701
+pdf: lecture7.1.pdf
+description: "Editorial decisions, journal roles, reviewer responsibilities, and assessing a paper"
 format:
   revealjs:
     theme: ../styles.scss
@@ -16,172 +18,269 @@ format:
     navigation-mode: linear
     controls: true
     progress: true
-    scrollable: true
+    scrollable: false
     auto-stretch: false
-    code-overflow: wrap
     link-external-newwindow: true
     pdf-separate-fragments: false
     citations-hover: true
-    html-math-method: mathml
-description: "Evaluate contribution, credibility, and clarity; write actionable referee comments."
 ---
 
 ## Before class
 
-- Agricultural and Applied Economics Association, *AJAE Refereeing Criteria* [@aaea2013refereeing].
-- Berk, Harvey, and Hirshleifer, “Preparing a Referee Report: Guidelines and Perspectives” [@berk2015referee].
-- Ethridge, Appendix D, “Guidelines for Critiquing Papers” [@ethridge2004appendixd].
-- U.S. EPA, *Peer Review Process, Evaluation Criteria and Rating Classifications* [@epa2016evaluation].
+- AAEA, assigned *AJAE Refereeing Criteria* [@aaea2013refereeing]
+- Ethridge, Appendix D, “Guidelines for Critiquing Papers” [@ethridge2004appendixd]
+- U.S. EPA, assigned peer review criteria for a research proposal [@epa2016evaluation]
+- Berk, Harvey, and Hirshleifer, “Preparing a Referee Report” [@berk2015referee]
 
-Readings and course handouts are available on [Canvas](https://colostate.instructure.com/courses/230315/pages/readings).
-
-## The reviewer's job
-
-Help the editor assess the paper and help the author understand its strengths and weaknesses.
-
-- Identify the contribution.
-- Assess the evidence and reasoning.
-- Distinguish essential revisions from optional improvements.
-- Explain the recommendation.
-
-## Where the report fits
-
-A typical sequence:
-
-1. Submission and editorial screening.
-2. Invitation to reviewers.
-3. Reports and editorial decision.
-4. Revision, rejection, or acceptance.
-
-Procedures vary by journal. Follow the instructions for the specific review.
-
-## Evaluate the paper in front of you
-
-- Engage with its question and intended contribution.
-- Do not require the author to write your preferred different paper.
-- Explain problems rather than merely declaring them.
-- Be direct and constructive.
-
-::: {.source}
-Source: @berk2015referee.
+::: notes
+The assigned AJAE PDF is an older guideline. The current AJAE referee page appears later and governs the journal example. Ethridge is a two-page scan in the repository. The EPA reading concerns grant proposals. Berk, Harvey, and Hirshleifer is now available in the Unit 7 readings folder.
 :::
 
-## AJAE: several dimensions of merit
+## Learning objectives
 
-The assigned criteria address:
+By the end of class, students should be able to
 
-- Contribution and originality.
-- Scholarship and analysis.
-- Appeal to the readership.
-- Appropriate illustrations and length.
+1. Trace a manuscript from submission to an editorial decision
+2. Identify which journal roles coordinate, assess, advise, and decide
+3. Apply reviewer ethics and current AI rules to common situations
+4. Explain how a referee's assessment informs an editorial decision
 
-A report should explain how the paper meets or falls short of relevant criteria.
+# Publication decisions
 
-::: {.source}
-Source: @aaea2013refereeing.
+## Who decides whether a paper is accepted?
+
+- The author controls the submission and any revision
+- Referees provide expert assessments and recommendations
+- The editor weighs the paper, reports, journal fit, and possible revisions
+- The editor makes or communicates the decision under the journal's process
+
+Berk, Harvey, and Hirshleifer summarize the distinction: the referee advises and the editor decides [@berk2015referee]
+
+::: notes
+The editor's precise authority varies by journal. An associate editor might recommend a decision to a senior editor or have delegated decision authority. The publisher and editorial office support the process and set policies. They do not replace the handling editor's scholarly judgment.
 :::
 
-## Ethridge: follow the argument
+## From submission to an editorial decision
 
-- Is the objective clear?
-- Does the sequence of ideas lead toward it?
-- Does the organization help the reader?
-- Are important terms precise and consistent?
-- Which general problem matters more than sentence-level edits?
+1. The author submits a manuscript and required materials
+2. An editor screens it for fit, contribution, and readiness for review
+3. If it proceeds, the handling editor invites suitable referees
+4. Referees assess the paper and send reports and recommendations
+5. The editor weighs the reports and communicates a decision
+6. A revision invitation may lead to another review round
 
-::: {.source}
-Source: @ethridge2004appendixd.
-:::
-
-## Discussion: identify the binding weakness
-
-A paper has a clear question, polished prose, and precise estimates, but its comparison group is exposed to the treatment.
-
-- Which review criterion is affected?
-- Why does the concern matter?
-- What evidence or revision could address it?
-- When would this be fatal to the paper's main claim?
-
-Hypothetical review exercise.
-
-## Structure a referee report
-
-1. Brief summary of question, method, and main contribution.
-2. Overall assessment.
-3. Major comments, ordered by importance.
-4. Specific comments with locations.
-5. Recommendation communicated as the journal requests.
-
-A summary demonstrates understanding; it should not dominate the report.
-
-## Make a major comment actionable
-
-A strong comment contains:
-
-- **Concern:** what is wrong or unclear?
-- **Consequence:** how does it affect the conclusion?
-- **Remedy:** what analysis or explanation could resolve it?
-- **Priority:** is it essential?
-
-Avoid an unexplained list of preferred robustness checks.
-
-## Exercise: revise a weak comment
-
-> The empirical strategy is unconvincing. Add more controls.
-
-Rewrite it to identify:
-
-- The potential confounder.
-- Why it threatens the interpretation.
-- A feasible diagnostic or revision.
-- What remains uncertain even after that revision.
-
-## Discussion: Berk, Harvey, and Hirshleifer
-
-- How can a reviewer distinguish an essential change from an optional suggestion?
-- What makes a recommendation useful to an editor?
-- Why can unnecessary revision requests slow scientific progress?
-- How should a reviewer handle limits to their own expertise?
-
-## Research proposal review: the EPA example {.dense}
-
-The assigned historical criteria include:
-
-- Research merit.
-- Responsiveness to the funding call.
-- Project management.
-- Other factors such as innovation and engagement.
-
-A promising idea must also be feasible and appropriate for the call.
+Journals assign these tasks to different roles and may decline a paper before external review
 
 ::: {.source}
-Source: @epa2016evaluation, the assigned 2016 document.
+Sources: [Wiley reviewer guidance](https://authors.wiley.com/Reviewers/journal-reviewers/how-to-perform-a-peer-review/work-with-editors.html) and [Elsevier reviewer guidance](https://www.elsevier.com/en-gb/reviewer/how-to-review), checked 14 Nov 2026
 :::
 
-## Discussion: journal versus proposal review
+## Why can the outcome feel uncertain?
 
-Compare the AJAE and EPA criteria.
+- The journal's fit and contribution standards require judgment
+- Referees may bring different expertise and reach different assessments
+- An editor may give more weight to one concern than another
+- A revision can address some concerns and leave others unresolved
 
-- Which standards overlap?
-- Which apply mainly to work not yet completed?
-- How should uncertainty about feasibility affect a proposal review?
-- How would you revise your proposal after this comparison?
+The assignment of editors and referees introduces variation. A decision should still rest on reasons that the editor can explain
 
-## Workshop: a short referee report
+::: notes
+Berk, Harvey, and Hirshleifer describe the importance of a paper as a particularly subjective part of review. Their guidance asks referees to support a recommendation with reasons. Avoid calling acceptance a random draw: the process includes uncertainty and discretionary judgment, while editors remain accountable for decisions.
+:::
 
-Review a partner's proposal or a selected course paper.
+# Editorial roles and journals
 
-Write:
+## Roles around one submission
 
-1. A two-sentence summary.
-2. Its strongest contribution.
-3. One major concern with a feasible remedy.
-4. One specific clarification.
-5. A reasoned overall assessment.
+| Role | Typical contribution |
+|---|---|
+| Editorial office or managing editor | Checks files and coordinates submissions |
+| Handling editor | Obtains reviews and makes or recommends a decision |
+| Associate editor or equivalent | Handles or advises on papers, depending on the journal |
+| Referee | Assesses the paper and recommends an outcome |
 
-## Before you leave
+The title **managing editor** may describe an academic editor with decision authority or an administrative role. Check the journal's structure
 
-Check that your most important criticism explains both why it matters and what the author could do about it.
+::: notes
+Do not infer authority from a title. At AJAE, the listed managing editor is also one of four editors. At AEPP, the managing editor coordinates an editorial team. Food Policy lists co-editors-in-chief and co-editors. Referees advise in all three examples.
+:::
+
+## AJAE: four editors and associate editors
+
+- The current board lists **four AJAE editors** and identifies one as managing editor
+- It also lists associate editors
+- AAEA states that each editor handles a share of submissions and makes editorial decisions on those papers
+- Associate editors assist the editors in manuscript review
+
+::: {.source}
+Sources: [AJAE board](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/editorial-board), [AAEA editorship call](https://www.aaea.org/publications/ajae/call-for-ajae-editor), checked 14 Nov 2026
+:::
+
+::: notes
+The current board names Metin Çakır, Berna Karali, Christian Langpap, and Nicholas Magnan as editors. AAEA's editorship call says each co-editor handles roughly one-fourth of submissions and makes independent decisions. AAEA's operating policy describes associate editors as assisting editors. Current assignments for any one associate editor require the journal's invitation or internal instructions.
+:::
+
+## AEPP: article types shape editor roles
+
+- The current board lists a **managing editor**, **submitted article editors**, a **featured article editor**, and editorial board members
+- AAEA describes the managing editor as coordinating submissions and the editorial team
+- Submitted article editors manage review of original research submissions
+- AEPP specifies double-anonymous review for submitted articles
+
+::: {.source}
+Sources: [AEPP board](https://onlinelibrary.wiley.com/page/journal/20405804/homepage/editorial-board), [AEPP author guidelines](https://onlinelibrary.wiley.com/page/journal/20405804/homepage/author-guidelines), [AAEA role description](https://www.aaea.org/UserFiles/file/Exchange_FEB2024Issue4_v2.pdf), checked 14 Nov 2026
+:::
+
+::: notes
+The live board lists three submitted article editors, while the 2024 AAEA role description described two. Use the live board for current composition and the AAEA description for general duties. Public material does not establish exactly how final decisions are delegated among these editors.
+:::
+
+## Food Policy: co-editors and external referees
+
+- A 2025 journal editorial describes **co-editors-in-chief** supported by **co-editors**, a title formerly called associate editor
+- It describes review by at least two subject experts without conflicts for papers other than editorials
+- Elsevier states that editors are responsible for final editorial decisions
+
+::: {.source}
+Sources: [Food Policy at 50 years](https://www.sciencedirect.com/science/article/pii/S0306919225002210), [Elsevier ethics](https://www.elsevier.com/about/policies-and-standards/publishing-ethics), checked 14 Nov 2026
+:::
+
+::: notes
+The journal's 2025 editorial verifies the co-editor-in-chief and co-editor structure and the two-referee practice at that time. Its live editorial-board and guide-for-authors pages could not be fetched during this review. Do not name current officeholders or specify how decisions are divided among co-editors without checking those pages.
+:::
+
+## JEEM: editorial screening
+
+- *Journal of Environmental Economics and Management* publishes research on environmental and resource economics
+- Its publisher says the journal screens submissions before external review and desk rejects some papers for fit or quality
+- The editor's decision letter determines whether a rejected paper may be reconsidered
+- The live editorial board was unavailable during this review, so role titles and delegated decision authority are left open
+
+::: {.source}
+Source: [Elsevier's JEEM journal page](https://shop.elsevier.com/journals/journal-of-environmental-economics-and-management/0095-0696), checked 14 Nov 2026
+:::
+
+## JARE: editors make the final decision
+
+- *Journal of Agricultural and Resource Economics* lists four editors
+- The editors assess each submission's suitability for the journal
+- Suitable papers typically go to at least two independent reviewers under double-blind review
+- JARE states that its editors make the final acceptance or rejection decision
+
+::: {.source}
+Sources: [JARE editorial policies](https://jareonline.org/editorial-policies/), [JARE editors](https://jareonline.org/), checked 14 Nov 2026
+:::
+
+::: notes
+JARE's public policies explicitly identify the editors as final decision makers. The site does not specify how individual submissions are divided among the four listed editors. The JEEM journal page confirms prescreening and decision-letter authority; its live ScienceDirect board was inaccessible. Do not infer JEEM's internal delegation from Elsevier's generic editor titles.
+:::
+
+# Reviewer responsibilities
+
+## Before accepting a review invitation
+
+- Check your expertise and whether you can meet the deadline
+- Disclose conflicts that could affect impartiality and ask the editor for guidance
+- Keep the manuscript and review correspondence confidential
+- Obtain the editor's permission before involving a student or colleague
+- Request citations only when they have a scholarly reason, including citations to your own work
+
+If you suspect plagiarism, fabrication, or another integrity problem, send the concern and its basis to the editor. The journal handles any investigation
+
+::: {.source}
+Sources: [COPE reviewer ethics](https://members.publicationethics.org/sites/default/files/ethical-guidelines-peer-reviewers-cope.pdf), [Wiley ethics guidance](https://authors.wiley.com/ethics-guidelines/index.html), checked 14 Nov 2026
+:::
+
+## AI rules for AJAE and AEPP reviewers
+
+**Wiley publisher guidance, checked 14 Nov 2026**
+
+- Do not upload any part of a submitted manuscript, including figures or tables, to a generative AI tool
+- A reviewer may use AI to polish the wording of a report while keeping the manuscript confidential
+- Disclose such AI use to the handling editor when submitting the report
+- Keep the assessment and responsibility for the report with the human reviewer
+
+The public journal pages checked did not add a separate AJAE or AEPP reviewer AI rule. Follow any stricter instruction in the review invitation
+
+::: {.source}
+Sources: [Wiley peer-review AI policy](https://authors.wiley.com/ethics-guidelines/index.html), [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), [AEPP author guidelines](https://onlinelibrary.wiley.com/page/journal/20405804/homepage/author-guidelines)
+:::
+
+## AI rules for Food Policy and JEEM reviewers
+
+**Elsevier publisher guidance, checked 14 Nov 2026**
+
+- Do not upload the manuscript or any part of it to an AI tool, including a private tool
+- Supportive use may include improving report language or a background literature search without confidential material
+- Use only a private tool for permitted support and retain human control of the assessment
+- Disclose the tool and purpose in the review report; basic spelling and grammar checks need no disclosure
+
+These are Elsevier-wide rules. The live Food Policy and JEEM pages were unavailable to verify additional journal rules. Check the invitation for any more specific instruction
+
+::: {.source}
+Source: [Elsevier generative AI policy for journal reviewers](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals)
+:::
+
+## JARE reviewer AI guidance
+
+JARE's public editorial and author policies reviewed on 14 Nov 2026 do not state a reviewer AI rule
+
+- Keep the submitted paper confidential
+- Follow the review invitation and any instructions in the submission system
+- Ask the editor before using AI assistance if the journal's rule is unclear
+
+The Wiley and Elsevier policies on the preceding slides belong to their respective publishers
+
+::: {.source}
+Sources: [JARE editorial policies](https://jareonline.org/editorial-policies/), [JARE author guidelines](https://jareonline.org/author-guidelines/), checked 14 Nov 2026
+:::
+
+# Assessing a paper
+
+## First pass: question, fit, and contribution
+
+Start by identifying
+
+1. The research question and the claim the paper makes
+2. The journal audience and contribution relative to cited work
+3. The part of the paper that most needs support
+
+The current AJAE criteria ask about fit, contribution, scholarship, and presentation. Ethridge asks reviewers to follow the argument and address general problems before sentence-level edits
+
+::: {.source}
+Sources: [current AJAE criteria](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), Ethridge Appendix D [@ethridge2004appendixd]
+:::
+
+## Second pass: evidence for the main claim
+
+- **Data and measurement:** Who enters the sample, and what does each central variable record?
+- **Empirical strategy:** What comparison identifies the quantity of interest, under which assumptions?
+- **Results and robustness:** Which estimates support the central claim, and which checks probe its limits?
+- **Interpretation:** Does the conclusion stay within the population, measures, and design?
+
+Mark the page, table, or sentence supporting every major concern
+
+::: {.source}
+Sources: [current AJAE criteria](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), assigned AJAE criteria [@aaea2013refereeing]
+:::
+
+## Major concerns and smaller suggestions
+
+**Major concern:** Resolving it could change the main inference, contribution, or suitability for the journal
+
+**Smaller suggestion:** It improves clarity, presentation, or a secondary analysis without changing the central claim
+
+An actionable major comment identifies the relevant passage, explains the consequence, and proposes a feasible response
+
+Berk, Harvey, and Hirshleifer ask referees to separate changes needed for publication from optional suggestions [@berk2015referee]
+
+::: notes
+Keep the ranking tied to the paper's stated question. A missing variable may be a major problem when it changes the outcome's meaning. A request for another table may be minor if it clarifies an already supported result. Ask what the author can realistically do with the available data.
+:::
+
+## Next class
+
+Lecture 7.2 addresses the written report, confidential advice to the editor, recommendations, and responses to criticism
 
 ## References {.smaller}
 
@@ -190,6 +289,6 @@ Check that your most important criticism explains both why it matters and what t
 
 ## Course navigation
 
-- [All lectures](lectures.qmd)
-- [Schedule and preparation](../2026/schedule.qmd)
-- [Course reading list](../2026/readings.qmd)
+- [All lectures](https://laurenchenarides.github.io/csu-arec-570/lectures/lectures.html)
+- [Schedule and preparation](https://laurenchenarides.github.io/csu-arec-570/2026/schedule.html)
+- [Course reading list](https://laurenchenarides.github.io/csu-arec-570/2026/readings.html)

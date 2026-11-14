@@ -1,9 +1,11 @@
 ---
-title: "Lecture 7.2: Responding to Reviewers"
+title: "Lecture 7.2: Referee Reports and Author Responses"
 subtitle: "AREC 570 / ECON 530 · Unit 7"
 author: "Lauren Chenarides"
 lecture: "7.2"
 order: 702
+pdf: lecture7.2.pdf
+description: "Reports to authors and editors, recommendations, editorial decisions, and author responses"
 format:
   revealjs:
     theme: ../styles.scss
@@ -16,181 +18,234 @@ format:
     navigation-mode: linear
     controls: true
     progress: true
-    scrollable: true
+    scrollable: false
     auto-stretch: false
-    code-overflow: wrap
     link-external-newwindow: true
     pdf-separate-fragments: false
     citations-hover: true
-    html-math-method: mathml
-description: "Plan revisions, answer criticism with evidence, and communicate disagreements clearly."
 ---
 
 ## Before class
 
-- Boonpramote, *Writing for Economics Journals: Elements of Publication Success* [@boonpramote2000writing].
-- Choi, “Rejection and Revision” [@choi_nodate_rejection].
-- Fryer, “A Response to Steven Durlauf and James Heckman” [@fryer2020response].
+- Boonpramote, *Writing for Economics Journals* [@boonpramote2000writing]
+- Choi, “Rejection and Revision” [@choi_nodate_rejection]
+- Fryer, “A Response to Steven Durlauf and James Heckman” [@fryer2020response]
 
-Readings and course handouts are available on [Canvas](https://colostate.instructure.com/courses/230315/pages/readings).
+Bring one passage from Choi about responding to criticism and one from Fryer where the author defines the scope of a claim
 
-## Read the decision before drafting a response
-
-- What did the editor decide?
-- Which concerns are central?
-- What revision is invited or required?
-- What deadline and submission instructions apply?
-
-A revision invitation is an opportunity, not a guarantee of acceptance.
-
-## What rejection can teach us
-
-Possible problems include:
-
-- Unclear contribution.
-- A gap between evidence and claims.
-- Weak organization or exposition.
-- Poor fit with the journal.
-- A substantive methodological flaw.
-
-Separate presentation problems from problems requiring new analysis.
-
-## Discussion: Boonpramote
-
-The reading approaches publication from editors' and referees' perspectives.
-
-- What makes a contribution recognizable?
-- How can weak communication obscure useful research?
-- Which concerns can be addressed through writing?
-- Which require changing the research itself?
-
-Find an example in the reading for each kind of revision.
-
-## Choi: persist and listen
-
-- Read the criticism carefully.
-- Look for useful information even in an unwelcome report.
-- Treat misunderstanding as a reason to improve clarity.
-- Respond to substance without attacking the reviewer.
-
-::: {.source}
-Source: @choi_nodate_rejection.
+::: notes
+Boonpramote is a scanned PDF in the repository. Students can identify a passage about communication with editors or referees. Fryer is public scholarly correspondence about a published debate. Its form differs from a response under an editor's revision letter.
 :::
 
-## Build a revision plan {.dense}
+## Learning objectives
 
-| Comment | Planned response | Manuscript change | Status |
-|:---|:---|:---|:---|
-| Outcome definition unclear | Define units and timing | Data section | Pending |
-| Comparison group questionable | Investigate exposure | Analysis and limitations | Pending |
-| Conclusion too broad | Narrow claim | Abstract and conclusion | Pending |
+By the end of class, students should be able to
 
-Illustrative plan. Assign responsibility and resolve dependencies.
+1. Explain the purposes of comments to authors and confidential comments to the editor
+2. Distinguish necessary revisions from optional suggestions
+3. Explain how recommendations inform an editorial decision
+4. Describe a direct, verifiable response to a substantive comment
 
-## Answer each comment directly
+# Preparing the referee report
 
-For every substantive comment:
+## Two audiences for a referee
 
-1. State the concern.
-2. Explain your response.
-3. Describe the change or provide a reasoned disagreement.
-4. Identify where the manuscript changed.
-5. State any remaining limitation.
+| Report to authors | Confidential comments to the editor |
+|---|---|
+| Explains strengths and substantive concerns | Gives an overall recommendation and its reasons |
+| Shows the evidence behind each concern | Assesses whether there is a path to publication |
+| Offers feasible changes or clarifications | Notes conflicts, expertise limits, or integrity concerns |
 
-Make the reviewer able to verify your answer.
-
-## When you agree
-
-> We agree that the outcome definition was ambiguous. We now specify the reference period and units in the Data section and use the same definition in Table 1.
-
-Why is this more useful than “Fixed” or “Thank you”?
-
-Hypothetical response example.
-
-## When you disagree
-
-- Restate the concern fairly.
-- Explain why the requested change would not resolve it or would change the question.
-- Supply evidence or reasoning.
-- Clarify the manuscript where misunderstanding is plausible.
-- Acknowledge what remains unresolved.
-
-Disagreement should be specific and verifiable.
-
-## Discussion: Choi's recommendations
-
-- Which recommendations improve the substance of a revision?
-- Which concern tone and persistence?
-- Which advice is context-dependent?
-- How would you respond if two reviewers made incompatible requests?
-
-Distinguish general advice from a particular editor's instructions.
-
-## Fryer: map the response
-
-The response organizes the debate around:
-
-- What the analysis claims about racial differences and discrimination.
-- Selection into police-civilian interactions.
-- The reliability of police narratives.
-
-Identify where the author agrees, disagrees, or clarifies the scope of a claim.
+AJAE asks referees to keep the accept or reject recommendation out of the report to authors
 
 ::: {.source}
-Source: @fryer2020response.
+Sources: [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), Berk, Harvey, and Hirshleifer [@berk2015referee], checked 14 Nov 2026
 :::
 
-## Discussion: evaluate the response
+## Preparing a report to authors
 
-Choose one of those three issues.
+1. Summarize the question, claimed contribution, and main result
+2. Identify the concerns that affect the main claim or journal contribution
+3. Give evidence and a feasible response for each major concern
+4. Group smaller suggestions after the substantive concerns
 
-- What criticism is being answered?
-- What evidence or reasoning is offered?
-- Does the response change the analysis, narrow the claim, or defend the original approach?
-- What question would you still want answered?
+The author should be able to locate the issue and understand what evidence or revision would address it
 
-Read this as an exercise in evaluating argument, not as evidence that the underlying debate is settled.
+::: {.source}
+Sources: Berk, Harvey, and Hirshleifer [@berk2015referee], [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), Ethridge [@ethridge2004appendixd]
+:::
 
-## Communicate other substantive changes
+::: notes
+Invite students to identify a passage in Boonpramote that addresses how a contribution is communicated to editors or referees. The repository copy is scanned, so this prompt asks students to supply the passage rather than assigning a claim to the reading.
+:::
 
-Tell the editor and reviewers about important changes beyond their requests:
+## Necessary changes and suggestions
 
-- New data.
-- A different specification.
-- Additional checks.
-- Revised interpretation.
+**Necessary for publication**
 
-Explain why the change was made and how it affects the conclusions.
+- A concern changes the credibility, meaning, or contribution of the central result
+- The report explains why the issue matters and what would resolve it
 
-## Should review correspondence be public?
+**Optional suggestion**
 
-The source deck raises transparency in peer review.
+- A change may improve clarity or extend the paper without determining publishability
+- The author can consider its value and cost
 
-Discuss possible effects on:
+Berk, Harvey, and Hirshleifer ask referees to make this distinction explicit [@berk2015referee]
 
-- Accountability and learning.
-- Candor.
-- Confidentiality.
-- Willingness to review.
+## Example: connect evidence to a comment
 
-What publication policy would balance these concerns?
+**Illustrative claim:** Revised SNAP stocking standards improved household diet quality
 
-## Workshop: write a response
+**Evidence described:** A change in the number of SNAP-authorized retailers
 
-Use the major comment from Lecture 7.1.
+> The reported outcome is retailer authorization. It does not measure household purchases or diets. Please limit the conclusion to the change in authorized retailers, or provide direct evidence on purchases and diet quality
 
-Produce:
+The comment identifies the measure, explains the gap in the claim, and gives the authors a feasible response
 
-1. A response paragraph.
-2. A proposed manuscript revision.
-3. A precise location for the change.
-4. An explanation of what remains uncertain.
+::: notes
+This is a self-contained teaching example based on concepts from Unit 4. It is not a confidential manuscript and calls for no student review exercise. The evidence could still be relevant to food access, but the diet-quality claim requires additional observations.
+:::
 
-Exchange with your reviewer. Can they verify that the concern was addressed?
+## Confidential comments to the editor
 
-## Before you leave
+Summarize the paper's contribution, principal strengths, and decisive concerns
 
-Identify your first revision task and the evidence that would show it is complete.
+- State a recommendation and explain its basis
+- Say whether a revision could address the main concerns
+- Describe where your expertise is limited
+- Raise possible research-integrity problems with specific evidence through this channel
+
+The substantive assessment should be consistent with what the authors receive
+
+::: {.source}
+Sources: [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), Berk, Harvey, and Hirshleifer [@berk2015referee], [COPE reviewer ethics](https://members.publicationethics.org/sites/default/files/ethical-guidelines-peer-reviewers-cope.pdf), checked 14 Nov 2026
+:::
+
+## Example: advice to the editor
+
+> The authorization result may contribute to research on retailer participation. The paper currently describes it as evidence of improved diets, an outcome it does not observe. A revision that defines the measured outcome and limits the conclusion could address this concern. My recommendation depends on the paper's contribution after that revision
+
+The author report contains the underlying measurement concern. The confidential note explains its importance for the editorial decision
+
+::: notes
+In an actual report, select the journal's requested recommendation category. The example shows the logic of confidential advice without implying that any particular journal would offer a revision.
+:::
+
+# Editorial recommendations and decisions
+
+## A recommendation is advice to the editor
+
+- The referee assesses the paper and recommends an outcome
+- Another referee may emphasize different strengths or concerns
+- The editor evaluates the paper and reports together
+- The editor or delegated journal role communicates the decision
+
+At AJAE, each co-editor handles a share of submissions and makes decisions on those papers. JARE states that its editors make final acceptance or rejection decisions
+
+::: {.source}
+Sources: [AAEA AJAE editorship description](https://www.aaea.org/publications/ajae/call-for-ajae-editor), [JARE editorial policies](https://jareonline.org/editorial-policies/), checked 14 Nov 2026
+:::
+
+## Why recommendations can differ
+
+Referees may agree on the facts and still differ about
+
+- How much the question contributes to the journal
+- Whether a concern can be resolved in one revision
+- Whether a requested analysis is necessary for the central claim
+- How the paper fits the journal's readership
+
+Berk, Harvey, and Hirshleifer describe contribution as a particularly judgment-dependent part of a report. The recommendation should explain the judgment [@berk2015referee]
+
+::: notes
+Return to the Day 1 distinction between uncertainty and arbitrariness. Different reports do not make the decision a vote. The editor weighs the reasons, can seek further advice, and communicates a decision under the journal's procedures.
+:::
+
+## What an editorial decision communicates
+
+- Acceptance, a revision invitation, or rejection
+- The main reasons for the decision
+- The conditions and deadline for a requested revision
+- Whether another review round is expected or possible
+
+AJAE's referee form distinguishes acceptance without revision, acceptance with revisions, revision and resubmission, rejection, and definite rejection. Other journals use their own categories
+
+::: {.source}
+Source: [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), checked 14 Nov 2026
+:::
+
+# Responding as an author
+
+## Read the decision letter first
+
+- Identify what the editor asks the authors to resolve
+- Separate concerns requiring analysis from requests for explanation
+- Locate inconsistent requests across reports
+- Plan the manuscript changes and response letter together
+
+Choi's discussion of rejection and revision emphasizes careful attention to criticism [@choi_nodate_rejection]
+
+::: notes
+The editor's letter may prioritize or reconcile conflicting referee requests. For a rejection, the author can still use the reports to improve the paper before submitting elsewhere. A revision invitation does not guarantee acceptance.
+:::
+
+## Make the response verifiable
+
+For each substantive comment
+
+1. Restate the concern accurately
+2. Explain the analysis or textual change
+3. Identify the section, page, table, or line changed
+4. Explain any remaining limitation or reasoned disagreement
+
+A response letter helps the editor and referees check the revised manuscript efficiently
+
+::: {.source}
+Sources: Choi [@choi_nodate_rejection], Berk, Harvey, and Hirshleifer [@berk2015referee]
+:::
+
+## Example: response to the SNAP comment
+
+> We revised the abstract, data section, and conclusion to state that the outcome is the number of SNAP-authorized retailers. We do not observe purchases or diet quality and have removed claims about those outcomes. The revised data section defines authorization status, and the conclusion now describes the retailer-participation result
+
+The editor can verify the change in the revised manuscript and assess whether the narrower contribution fits the journal
+
+::: notes
+The example illustrates a response to the comment shown earlier. A real response letter would identify exact manuscript locations and describe any additional analyses performed.
+:::
+
+## Rejection and subsequent revision
+
+- Identify the editor's decisive reasons for rejection
+- Decide which concerns require new evidence, a narrower claim, or clearer writing
+- Revise before submitting to another journal
+- Check the next journal's audience and submission requirements
+
+**Reading discussion:** Which advice in Choi applies when the authors cannot return to the same journal? [@choi_nodate_rejection]
+
+# Public scholarly response
+
+## Fryer's response to published criticism
+
+Fryer answers a public critique by Durlauf and Heckman. The reply addresses the scope of the paper's claims, selection into police interactions, and the interpretation of police narratives [@fryer2020response]
+
+**Reading discussion**
+
+- Which criticism is being answered in the passage you marked?
+- Which evidence or reasoning does the author offer?
+- How does the reply specify the claim's scope?
+
+::: notes
+Use the assigned passage to examine how a scholar answers substantive criticism. This published response is a distinct form of exchange from confidential peer review. Avoid treating it as evidence that the underlying empirical debate is settled.
+:::
+
+## Closing points
+
+- Referees advise editors with reasons and evidence
+- Editors weigh those assessments and make or communicate decisions under journal rules
+- Reports distinguish publication concerns from suggestions
+- Authors address criticism with manuscript changes that an editor can verify
 
 ## References {.smaller}
 
@@ -199,6 +254,6 @@ Identify your first revision task and the evidence that would show it is complet
 
 ## Course navigation
 
-- [All lectures](lectures.qmd)
-- [Schedule and preparation](../2026/schedule.qmd)
-- [Course reading list](../2026/readings.qmd)
+- [All lectures](https://laurenchenarides.github.io/csu-arec-570/lectures/lectures.html)
+- [Schedule and preparation](https://laurenchenarides.github.io/csu-arec-570/2026/schedule.html)
+- [Course reading list](https://laurenchenarides.github.io/csu-arec-570/2026/readings.html)
