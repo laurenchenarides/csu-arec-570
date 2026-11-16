@@ -54,7 +54,10 @@ By the end of class, students should be able to
 - The editor weighs the paper, reports, journal fit, and possible revisions
 - The editor makes or communicates the decision under the journal's process
 
-Berk, Harvey, and Hirshleifer summarize the distinction: the referee advises and the editor decides [@berk2015referee]
+
+::: {.source}
+Sources: Berk, Harvey, and Hirshleifer summarize the distinction between the referee (as adviser) and the editor (as decider) [@berk2015referee]
+:::
 
 ::: notes
 The editor's precise authority varies by journal. An associate editor might recommend a decision to a senior editor or have delegated decision authority. The publisher and editorial office support the process and set policies. They do not replace the handling editor's scholarly judgment.
@@ -82,7 +85,7 @@ Sources: [Wiley reviewer guidance](https://authors.wiley.com/Reviewers/journal-r
 - An editor may give more weight to one concern than another
 - A revision can address some concerns and leave others unresolved
 
-The assignment of editors and referees introduces variation. A decision should still rest on reasons that the editor can explain
+The assignment of editors and referees introduces variation, but the decision still ultimately rests with the editor
 
 ::: notes
 Berk, Harvey, and Hirshleifer describe the importance of a paper as a particularly subjective part of review. Their guidance asks referees to support a recommendation with reasons. Avoid calling acceptance a random draw: the process includes uncertainty and discretionary judgment, while editors remain accountable for decisions.
@@ -154,7 +157,6 @@ The journal's 2025 editorial verifies the co-editor-in-chief and co-editor struc
 - *Journal of Environmental Economics and Management* publishes research on environmental and resource economics
 - Its publisher says the journal screens submissions before external review and desk rejects some papers for fit or quality
 - The editor's decision letter determines whether a rejected paper may be reconsidered
-- The live editorial board was unavailable during this review, so role titles and delegated decision authority are left open
 
 ::: {.source}
 Source: [Elsevier's JEEM journal page](https://shop.elsevier.com/journals/journal-of-environmental-economics-and-management/0095-0696), checked 14 Nov 2026
@@ -200,8 +202,6 @@ Sources: [COPE reviewer ethics](https://members.publicationethics.org/sites/defa
 - Disclose such AI use to the handling editor when submitting the report
 - Keep the assessment and responsibility for the report with the human reviewer
 
-The public journal pages checked did not add a separate AJAE or AEPP reviewer AI rule. Follow any stricter instruction in the review invitation
-
 ::: {.source}
 Sources: [Wiley peer-review AI policy](https://authors.wiley.com/ethics-guidelines/index.html), [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), [AEPP author guidelines](https://onlinelibrary.wiley.com/page/journal/20405804/homepage/author-guidelines)
 :::
@@ -214,8 +214,6 @@ Sources: [Wiley peer-review AI policy](https://authors.wiley.com/ethics-guidelin
 - Supportive use may include improving report language or a background literature search without confidential material
 - Use only a private tool for permitted support and retain human control of the assessment
 - Disclose the tool and purpose in the review report; basic spelling and grammar checks need no disclosure
-
-These are Elsevier-wide rules. The live Food Policy and JEEM pages were unavailable to verify additional journal rules. Check the invitation for any more specific instruction
 
 ::: {.source}
 Source: [Elsevier generative AI policy for journal reviewers](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals)
@@ -235,7 +233,7 @@ The Wiley and Elsevier policies on the preceding slides belong to their respecti
 Sources: [JARE editorial policies](https://jareonline.org/editorial-policies/), [JARE author guidelines](https://jareonline.org/author-guidelines/), checked 14 Nov 2026
 :::
 
-# Assessing a paper
+# Reviewing a paper
 
 ## First pass: question, fit, and contribution
 
@@ -245,7 +243,9 @@ Start by identifying
 2. The journal audience and contribution relative to cited work
 3. The part of the paper that most needs support
 
-The current AJAE criteria ask about fit, contribution, scholarship, and presentation. Ethridge asks reviewers to follow the argument and address general problems before sentence-level edits
+The current AJAE criteria ask about fit, contribution, scholarship, and presentation. 
+
+Ethridge asks reviewers to follow the argument and address general problems before sentence-level edits.
 
 ::: {.source}
 Sources: [current AJAE criteria](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), Ethridge Appendix D [@ethridge2004appendixd]

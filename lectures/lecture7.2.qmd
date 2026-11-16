@@ -122,18 +122,6 @@ The substantive assessment should be consistent with what the authors receive
 Sources: [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal/14678276/homepage/referees), Berk, Harvey, and Hirshleifer [@berk2015referee], [COPE reviewer ethics](https://members.publicationethics.org/sites/default/files/ethical-guidelines-peer-reviewers-cope.pdf), checked 14 Nov 2026
 :::
 
-## Example: advice to the editor
-
-> The authorization result may contribute to research on retailer participation. The paper currently describes it as evidence of improved diets, an outcome it does not observe. A revision that defines the measured outcome and limits the conclusion could address this concern. My recommendation depends on the paper's contribution after that revision
-
-The author report contains the underlying measurement concern. The confidential note explains its importance for the editorial decision
-
-::: notes
-In an actual report, select the journal's requested recommendation category. The example shows the logic of confidential advice without implying that any particular journal would offer a revision.
-:::
-
-# Editorial recommendations and decisions
-
 ## A recommendation is advice to the editor
 
 - The referee assesses the paper and recommends an outcome
@@ -145,6 +133,18 @@ At AJAE, each co-editor handles a share of submissions and makes decisions on th
 
 ::: {.source}
 Sources: [AAEA AJAE editorship description](https://www.aaea.org/publications/ajae/call-for-ajae-editor), [JARE editorial policies](https://jareonline.org/editorial-policies/), checked 14 Nov 2026
+:::
+
+## Example: advice to the editor
+
+> I have completed my review of the manuscript “Insert Title Here” (MS 26XXX), which was submitted for consideration in the *American Journal of Agricultural Economics*. After a thorough review of the manuscript, I recommend a rejection.
+
+> The manuscript does XYZ... The question is relevant and the data effort is substantial, but the paper is not yet publication-ready and, in its current form, does not provide a sufficiently credible basis for the policy conclusions. I have outlined my main concerns below: [List main concerns here].
+
+> Thank you for considering my comments. Should you require further clarification on my report, please do not hesitate to contact me. I would be happy to review the paper again, if requested.
+
+::: notes
+The confidential note explains the recommendation's importance for the editorial decision. In an actual report, select the journal's requested recommendation category. The example shows the logic of confidential advice without implying that any particular journal would offer a revision.
 :::
 
 ## Why recommendations can differ
@@ -184,7 +184,9 @@ Source: [AJAE referee instructions](https://onlinelibrary.wiley.com/page/journal
 - Locate inconsistent requests across reports
 - Plan the manuscript changes and response letter together
 
-Choi's discussion of rejection and revision emphasizes careful attention to criticism [@choi_nodate_rejection]
+::: {.source}
+Source: Choi's discussion of rejection and revision emphasizes careful attention to criticism [@choi_nodate_rejection]
+:::
 
 ::: notes
 The editor's letter may prioritize or reconcile conflicting referee requests. For a rejection, the author can still use the reports to improve the paper before submitting elsewhere. A revision invitation does not guarantee acceptance.
@@ -205,14 +207,18 @@ A response letter helps the editor and referees check the revised manuscript eff
 Sources: Choi [@choi_nodate_rejection], Berk, Harvey, and Hirshleifer [@berk2015referee]
 :::
 
-## Example: response to the SNAP comment
+## Example: cover letter summarizing major revisions
 
-> We revised the abstract, data section, and conclusion to state that the outcome is the number of SNAP-authorized retailers. We do not observe purchases or diet quality and have removed claims about those outcomes. The revised data section defines authorization status, and the conclusion now describes the retailer-participation result
+> On behalf of my coauthors as well as myself, thank you for the opportunity to revise and resubmit our paper for further consideration in Food Policy.
 
-The editor can verify the change in the revised manuscript and assess whether the narrower contribution fits the journal
+> As we hope to convey in our detailed responses to the reviewers, as well as a separate editorial response, we considerably revised the paper to address the comments and concerns. 
+
+> What follows is a summary of the main changes made to the manuscript, with a focus on the substantial changes to our empirical approach. 
+
+> First, we did X... Second, we did Y... Third, to address Z, we did this...
 
 ::: notes
-The example illustrates a response to the comment shown earlier. A real response letter would identify exact manuscript locations and describe any additional analyses performed.
+A response letter should identify exact manuscript locations and describe any additional analyses performed.
 :::
 
 ## Rejection and subsequent revision
@@ -222,19 +228,19 @@ The example illustrates a response to the comment shown earlier. A real response
 - Revise before submitting to another journal
 - Check the next journal's audience and submission requirements
 
+::: notes
 **Reading discussion:** Which advice in Choi applies when the authors cannot return to the same journal? [@choi_nodate_rejection]
+:::
 
 # Public scholarly response
 
 ## Fryer's response to published criticism
 
-Fryer answers a public critique by Durlauf and Heckman. The reply addresses the scope of the paper's claims, selection into police interactions, and the interpretation of police narratives [@fryer2020response]
+Fryer answers a public critique by Durlauf and Heckman. 
 
-**Reading discussion**
+The reply addresses the scope of the paper's claims, selection into police interactions, and the interpretation of police narratives [@fryer2020response]
 
-- Which criticism is being answered in the passage you marked?
-- Which evidence or reasoning does the author offer?
-- How does the reply specify the claim's scope?
+The authors chose to address a criticism, providing evidence and reasoning that address the public critique.
 
 ::: notes
 Use the assigned passage to examine how a scholar answers substantive criticism. This published response is a distinct form of exchange from confidential peer review. Avoid treating it as evidence that the underlying empirical debate is settled.
